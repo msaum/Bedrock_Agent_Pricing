@@ -1,0 +1,14 @@
+[project]
+name = "model-pricing"
+version = "0.1.0"
+description = "Explore Amazon Bedrock on-demand text model pricing and generate a low-cost benchmark report."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "boto3>=1.34",
+  "PyYAML>=6.0.2",
+]
+
+[tool.uv]
+# Keep `uv` configuration local to this folder so it behaves as a standalone tool.
+

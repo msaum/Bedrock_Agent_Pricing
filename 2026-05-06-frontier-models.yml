@@ -1,0 +1,87 @@
+schema_version: 1
+last_checked: '2026-05-06'
+sources:
+  Anthropic: https://platform.claude.com/docs/en/about-claude/pricing
+  Anthropic models: https://platform.claude.com/docs/en/about-claude/models/overview
+  OpenAI: https://developers.openai.com/api/docs/pricing
+  Google: https://ai.google.dev/gemini-api/docs/pricing
+  Meta: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-meta.html
+models:
+- provider: Anthropic
+  model: Claude Opus 4.7
+  input_per_1m: '5'
+  output_per_1m: '25'
+  source: Anthropic
+- provider: Anthropic
+  model: Claude Sonnet 4.6
+  input_per_1m: '3'
+  output_per_1m: '15'
+  source: Anthropic
+- provider: Anthropic
+  model: Claude Haiku 4.5
+  input_per_1m: '1'
+  output_per_1m: '5'
+  source: Anthropic
+- provider: OpenAI
+  model: gpt-5.5
+  input_per_1m: '5'
+  output_per_1m: '30'
+  source: OpenAI
+  note: short-context standard pricing
+- provider: OpenAI
+  model: gpt-5.5-pro
+  input_per_1m: '30'
+  output_per_1m: '180'
+  source: OpenAI
+  note: short-context standard pricing
+- provider: OpenAI
+  model: gpt-5.4
+  input_per_1m: '2.50'
+  output_per_1m: '15'
+  source: OpenAI
+  note: short-context standard pricing
+- provider: OpenAI
+  model: gpt-5.4-mini
+  input_per_1m: '0.75'
+  output_per_1m: '4.50'
+  source: OpenAI
+  note: short-context standard pricing
+- provider: Google
+  model: gemini-3.1-pro-preview
+  input_per_1m: '2'
+  output_per_1m: '12'
+  source: Google
+  note: standard pricing, prompts <= 200k tokens
+- provider: Google
+  model: gemini-3-flash-preview
+  input_per_1m: '0.50'
+  output_per_1m: '3'
+  source: Google
+  note: standard text pricing
+- provider: Google
+  model: gemini-3.1-flash-lite-preview
+  input_per_1m: '0.25'
+  output_per_1m: '1.50'
+  source: Google
+  note: standard text pricing
+- provider: Meta
+  model: Llama 4 Maverick 17B Instruct
+  input_per_1m: null
+  output_per_1m: null
+  source: Meta
+  pricing_model_query: Llama 4 Maverick
+  note: resolved from the Bedrock pricing catalog for the selected region
+- provider: Meta
+  model: Llama 4 Scout 17B Instruct
+  input_per_1m: null
+  output_per_1m: null
+  source: Meta
+  pricing_model_query: Llama 4 Scout
+  note: resolved from the Bedrock pricing catalog for the selected region
+- provider: Meta
+  model: Llama 3.3 70B Instruct
+  input_per_1m: null
+  output_per_1m: null
+  source: Meta
+  pricing_model_query: Llama 3.3 70B
+  note: resolved from the Bedrock pricing catalog for the selected region
